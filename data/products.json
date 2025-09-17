@@ -1,0 +1,162 @@
+[
+  {
+    "product_id": 1,
+    "title": "Wireless Bluetooth Headphones with Noise Cancellation",
+    "description": "Premium wireless headphones with ANC and 30h battery life.",
+    "price": 99.99,
+    "brand": "SoundMax",
+    "category": "Audio"
+  },
+  {
+    "product_id": 2,
+    "title": "Over-Ear Wired Headphones with Deep Bass",
+    "description": "Comfortable wired headphones with powerful bass and durable design.",
+    "price": 59.99,
+    "brand": "BassBoost",
+    "category": "Audio"
+  },
+  {
+    "product_id": 3,
+    "title": "Lightweight Wireless Earbuds with Long Battery Life",
+    "description": "Compact earbuds with 24h battery and charging case included.",
+    "price": 79.99,
+    "brand": "EarWave",
+    "category": "Audio"
+  },
+  {
+    "product_id": 4,
+    "title": "Gaming Headset with Mic and RGB Lights",
+    "description": "Immersive gaming headset with surround sound, detachable mic, and RGB lights.",
+    "price": 89.99,
+    "brand": "GameZone",
+    "category": "Gaming"
+  },
+  {
+    "product_id": 5,
+    "title": "Sports Wireless Earbuds Sweatproof",
+    "description": "Sweatproof wireless earbuds designed for running and workouts.",
+    "price": 69.99,
+    "brand": "FitSound",
+    "category": "Fitness"
+  },
+  {
+    "product_id": 6,
+    "title": "Smartwatch with Heart Rate Monitor",
+    "description": "Track your fitness, heart rate, and sleep with this stylish smartwatch.",
+    "price": 149.99,
+    "brand": "WristTech",
+    "category": "Wearables"
+  },
+  {
+    "product_id": 7,
+    "title": "4K Ultra HD Action Camera",
+    "description": "Rugged waterproof action camera with 4K recording and image stabilization.",
+    "price": 199.99,
+    "brand": "AdventureCam",
+    "category": "Cameras"
+  },
+  {
+    "product_id": 8,
+    "title": "Mechanical Gaming Keyboard with RGB",
+    "description": "Durable mechanical keyboard with customizable RGB lighting.",
+    "price": 89.99,
+    "brand": "KeyMaster",
+    "category": "Gaming"
+  },
+  {
+    "product_id": 9,
+    "title": "Portable Bluetooth Speaker Waterproof",
+    "description": "Compact waterproof speaker with powerful bass and 12h playtime.",
+    "price": 59.99,
+    "brand": "BoomBox",
+    "category": "Audio"
+  },
+  {
+    "product_id": 10,
+    "title": "Smart LED Light Bulbs Pack of 4",
+    "description": "Wi-Fi enabled LED bulbs with voice assistant compatibility.",
+    "price": 39.99,
+    "brand": "BrightHome",
+    "category": "Smart Home"
+  },
+  {
+    "product_id": 11,
+    "title": "Laptop Backpack with USB Charging Port",
+    "description": "Water-resistant backpack with padded laptop sleeve and USB port.",
+    "price": 49.99,
+    "brand": "CarryPro",
+    "category": "Accessories"
+  },
+  {
+    "product_id": 12,
+    "title": "Wireless Charging Pad Fast Charge",
+    "description": "Qi-enabled wireless charging pad with fast charge support.",
+    "price": 29.99,
+    "brand": "ChargeHub",
+    "category": "Accessories"
+  },
+  {
+    "product_id": 13,
+    "title": "Drone with 1080p HD Camera",
+    "description": "Foldable drone with 1080p camera, live video feed, and GPS.",
+    "price": 249.99,
+    "brand": "SkyFly",
+    "category": "Drones"
+  },
+  {
+    "product_id": 14,
+    "title": "Electric Toothbrush Rechargeable",
+    "description": "Rechargeable toothbrush with multiple cleaning modes and timer.",
+    "price": 39.99,
+    "brand": "SmilePro",
+    "category": "Personal Care"
+  },
+  {
+    "product_id": 15,
+    "title": "Smart Thermostat Wi-Fi Enabled",
+    "description": "Energy-saving thermostat with app control and scheduling.",
+    "price": 129.99,
+    "brand": "EcoTemp",
+    "category": "Smart Home"
+  },
+  {
+    "product_id": 16,
+    "title": "Noise-Cancelling Wireless Earbuds",
+    "description": "Premium earbuds with ANC, transparency mode, and wireless charging.",
+    "price": 149.99,
+    "brand": "ClearSound",
+    "category": "Audio"
+  },
+  {
+    "product_id": 17,
+    "title": "HD Projector Portable Mini",
+    "description": "Mini projector with 1080p support, HDMI, and USB connectivity.",
+    "price": 179.99,
+    "brand": "VisionCast",
+    "category": "Electronics"
+  },
+  {
+    "product_id": 18,
+    "title": "Fitness Tracker with SpO2 Monitor",
+    "description": "Track steps, calories, heart rate, and SpO2 with this sleek band.",
+    "price": 59.99,
+    "brand": "HealthBand",
+    "category": "Wearables"
+  },
+  {
+    "product_id": 19,
+    "title": "Cordless Vacuum Cleaner Lightweight",
+    "description": "Powerful cordless vacuum with long battery life and HEPA filter.",
+    "price": 199.99,
+    "brand": "CleanMax",
+    "category": "Home Appliances"
+  },
+  {
+    "product_id": 20,
+    "title": "Portable Monitor 15.6 inch Full HD",
+    "description": "Slim portable monitor with USB-C and HDMI input.",
+    "price": 229.99,
+    "brand": "ViewPro",
+    "category": "Electronics"
+  }
+]

@@ -1,0 +1,7 @@
+pandas
+scikit-learn
+numpy
+nltk
+transformers
+sentence-transformers
+streamlit
